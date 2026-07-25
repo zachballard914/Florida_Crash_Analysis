@@ -9,7 +9,7 @@ import pandas as pd
 # CONFIGURATION
 # ========================================
 
-TEST_MODE = False  # Set to False for full download
+TEST_MODE = True  # Set to False for full download
 TEST_LIMIT = 100  # Limit for testing mode
 
 # ==========================================
